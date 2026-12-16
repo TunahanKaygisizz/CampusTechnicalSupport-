@@ -1,3 +1,4 @@
+
 # Kampüs Teknik Destek, Ağ Envanteri ve Arıza Yönetim Sistemi
 
 ## Kullanılan Teknolojiler
@@ -25,53 +26,47 @@
 
 ## 1. Veritabanı Kurulumu
 
-SQL Server Management Studio üzerinden KampusTeknikDestek_FINAL.bak dosyasını geri yükleyiniz.
+SQL Server Management Studio üzerinden
+KampusTeknikDestek_FINAL.bak dosyasını geri yükleyiniz.
 
 Veritabanı adı KampusTeknikDestek olmalıdır.
 
-database.py dosyasındaki SQL Server sunucu adını kendi bilgisayarınıza göre düzenleyiniz.
+database.py dosyasındaki SQL Server sunucu adını
+kendi bilgisayarınıza göre düzenleyiniz.
 
-Varsayılan sunucu: `.\SQLEXPRESS`
+Varsayılan sunucu: .\SQLEXPRESS
 
 ## 2. Python Sanal Ortamının Oluşturulması
 
 Proje klasöründe terminal açarak çalıştırınız:
 
-```bash
-python -m venv venv
+    python -m venv venv
 
-venv\Scripts\activate
-```
+    venv\Scripts\activate
 
 ## 3. Gerekli Kütüphanelerin Kurulması
 
-```bash
-python -m pip install -r requirements.txt
-```
+    python -m pip install -r requirements.txt
 
 ## 4. Oturum Anahtarının Oluşturulması
 
 Terminalde aşağıdaki komutu çalıştırınız:
 
-```bash
-python -c "import secrets; print(secrets.token_hex(32))"
-```
+    python -c "import secrets; print(secrets.token_hex(32))"
 
 .env.example dosyasının bir kopyasını oluşturunuz.
 
-Dosyanın adını `.env` olarak değiştiriniz.
+Dosyanın adını .env olarak değiştiriniz.
 
 SESSION_SECRET alanına oluşturulan anahtarı yazınız.
 
 ## 5. Uygulamanın Başlatılması
 
-```bash
-python -m uvicorn main:app --reload
-```
+    python -m uvicorn main:app --reload
 
 Tarayıcı üzerinden aşağıdaki adrese giriniz:
 
-[http://127.0.0.1:8000](http://127.0.0.1:8000)
+http://127.0.0.1:8000
 
 ## Sistem Modülleri
 
@@ -110,6 +105,10 @@ Tarayıcı üzerinden aşağıdaki adrese giriniz:
 
 ## Açıklama
 
-Bu proje, üniversite kampüslerinde teknik destek işlemlerinin, cihaz envanterinin, ağ bilgilerinin, arıza taleplerinin ve bakım kayıtlarının merkezi olarak yönetilmesi amacıyla geliştirilmiştir.
+Bu proje, üniversite kampüslerinde teknik destek
+işlemlerinin, cihaz envanterinin, ağ bilgilerinin,
+arıza taleplerinin ve bakım kayıtlarının merkezi
+olarak yönetilmesi amacıyla geliştirilmiştir.
 
-Uygulama yerel geliştirme ve akademik gösterim amacıyla hazırlanmıştır.
+Uygulama yerel geliştirme ve akademik gösterim
+amacıyla hazırlanmıştır.
